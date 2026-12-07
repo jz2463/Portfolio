@@ -10,8 +10,8 @@ imagealt:
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
-![Project Work](assets/images/Thermo Portfolio 1.pdf)
-image: /assets/images/Thermo Portfolio 2.pdf
+![Project Work](assets/images/Thermo_Portfolio_1.png)
+![Project Work](assets/images/Thermo_Portfolio_2.png)
 image: /assets/images/Thermo Portfolio 3.pdf
 image: /assets/images/Thermo Portfolio 4.pdf
 image: /assets/images/Thermo Portfolio 5.pdf
