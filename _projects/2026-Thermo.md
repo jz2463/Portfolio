@@ -22,9 +22,9 @@ An automobile air-conditioning system is to be redesigned to use R-1234yf instea
 
 >My Calculations:
 
-![Project Work](/assets/images/Thermo_Portfolio_1.png)
-![Project Work](/assets/images/Thermo_Portfolio_2.png)
-![Project Work](/assets/images/Thermo_Portfolio_3.png)
-![Project Work](/assets/images/Thermo_Portfolio_4.png)
-![Project Work](/assets/images/Thermo_Portfolio_5.png)
-![Project Work](/assets/images/Thermo_Portfolio_6.png)
+![Project Work](assets/images/Thermo_Portfolio_1.png)
+![Project Work](assets/images/Thermo_Portfolio_2.png)
+![Project Work](assets/images/Thermo_Portfolio_3.png)
+![Project Work](assets/images/Thermo_Portfolio_4.png)
+![Project Work](assets/images/Thermo_Portfolio_5.png)
+![Project Work](assets/images/Thermo_Portfolio_6.png)
