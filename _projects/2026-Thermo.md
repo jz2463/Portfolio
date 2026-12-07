@@ -21,6 +21,7 @@ An automobile air-conditioning system is to be redesigned to use R-1234yf instea
 • Changes in kinetic and potential energy are negligible.
 
 >My Calculations:
+
 ![Project Work](/assets/images/Thermo_Portfolio_1.png)
 ![Project Work](/assets/images/Thermo_Portfolio_2.png)
 ![Project Work](/assets/images/Thermo_Portfolio_3.png)
