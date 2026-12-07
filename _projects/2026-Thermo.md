@@ -4,7 +4,7 @@ title: Automobile Air-Conditioning System
 description: Thermo Project
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/Thermo_Portfolio_1.png
+image: /assets/images/2026-Thermo-titlephoto.png
 imagealt: 
 ---
 
@@ -12,10 +12,11 @@ imagealt:
 > filler, here to show what a finished page looks like.
 ![Project Work](/assets/images/Thermo_Portfolio_1.png)
 ![Project Work](/assets/images/Thermo_Portfolio_2.png)
-image: /assets/images/Thermo Portfolio 3.pdf
-image: /assets/images/Thermo Portfolio 4.pdf
-image: /assets/images/Thermo Portfolio 5.pdf
-image: /assets/images/Thermo Portfolio 6.pdf
+![Project Work](/assets/images/Thermo_Portfolio_3.png)
+![Project Work](/assets/images/Thermo_Portfolio_4.png)
+![Project Work](/assets/images/Thermo_Portfolio_5.png)
+![Project Work](/assets/images/Thermo_Portfolio_6.png)
+
 As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
 
