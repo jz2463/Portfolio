@@ -59,5 +59,5 @@ You have been hired to develop a suitable truss design.
 
 ![Project Work]({{ '/assets/images/Statics Portfolio-9.png' | relative_url }})
 
->My final recommendation to safely minimizing the amount of material (mass) used in its construction is using a 6-span truss with each truss being 2 meters wide and 2 meters tall, with diagonals as depicted. My recommendation for material is Douglas Fir, with a cross-section of 65mmx65mm.
+>My final recommendation to safely minimizing the amount of material (mass) used in its construction is using a 6-span truss with each span being 2 meters wide and 2 meters tall, with diagonals as depicted. My recommendation for material is Douglas Fir, with a cross-section of 65mmx65mm.
 
